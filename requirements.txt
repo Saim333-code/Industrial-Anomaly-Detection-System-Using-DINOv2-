@@ -1,0 +1,40 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+
+# Computer Vision & Image Processing
+Pillow>=9.5.0
+imagehash>=4.3.1
+
+# Scientific Computing
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Visualization & Plotting
+matplotlib>=3.7.0
+plotly>=5.14.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Web Framework (Backend)
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+
+# Web Framework (Frontend)
+streamlit>=1.25.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Logging & Monitoring
+tensorboard>=2.13.0
+
+# Jupyter Notebook Support (optional, for sag_visualize.ipynb)
+jupyter>=1.0.0
+ipykernel>=6.23.0
+
+# Additional utilities
+python-multipart>=0.0.6  # For FastAPI file uploads
+

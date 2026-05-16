@@ -1,0 +1,11 @@
+*.pt
+*.pth
+*.ckpt
+
+runs/
+outputs/
+checkpoints/
+datasets/
+
+__pycache__/
+*.pyc
